@@ -81,6 +81,24 @@
     .mom-quote{font-size:clamp(23px,4vw,36px);line-height:1.8;color:#527158;margin:18px auto 0}
     .future{background:linear-gradient(145deg,#fff5e3,#fffaf5 60%,#fff)}
     .wish-card{max-width:760px;margin:35px auto 0;padding:clamp(24px,5vw,44px);border:1px solid #ecdcb7;border-radius:25px;background:rgba(255,255,255,.72);box-shadow:0 15px 42px rgba(132,105,64,.09);font-size:clamp(20px,3.2vw,27px);line-height:2;color:#584b3b}
+    .cake-card{max-width:650px;margin:38px auto 0;padding:28px 18px 24px;border:1px solid #f0d8df;border-radius:26px;background:linear-gradient(160deg,#fff,#fff5f7);box-shadow:0 16px 42px rgba(132,75,96,.09)}
+    .cake-card h3{font-size:clamp(25px,4vw,34px);font-weight:400;color:var(--deep);margin:0 0 5px}
+    .cake-card>p{font-size:17px;line-height:1.8;color:#806b77;margin:0 auto 5px}
+    .cake-scene{height:235px;max-width:370px;margin:4px auto 8px;position:relative;display:flex;align-items:flex-end;justify-content:center;padding-bottom:12px}
+    .cake{position:relative;width:min(86vw,320px);height:120px;border-radius:18px 18px 22px 22px;background:linear-gradient(180deg,#f8d9dc 0 17%,#fff5e9 17% 51%,#f3bfc9 51% 63%,#fff0df 63%);box-shadow:0 12px 0 #e4aab6,0 24px 0 #fff0df,0 36px 0 #dfa0ae,0 43px 20px rgba(117,61,80,.13)}
+    .cake:before{content:"";position:absolute;inset:0 0 auto;height:24px;border-radius:50%;background:#fff5f7;border-bottom:5px dotted #e9aebc}
+    .cake:after{content:"♥  ✦  ♥  ✦  ♥";position:absolute;inset:73px 0 auto;text-align:center;color:#c76d85;font:17px Arial,sans-serif;letter-spacing:5px}
+    .candles{position:absolute;z-index:1;bottom:120px;left:50%;transform:translateX(-50%);width:min(66vw,220px);display:flex;justify-content:space-between;align-items:flex-end}
+    .candle{width:20px;height:72px;border-radius:7px 7px 3px 3px;background:repeating-linear-gradient(135deg,#fff 0 8px,#d97c95 8px 15px);position:relative;box-shadow:0 2px 5px rgba(89,50,63,.12)}
+    .candle:nth-child(2),.candle:nth-child(4){height:85px}.candle:nth-child(3){height:94px}
+    .flame{position:absolute;width:18px;height:27px;left:1px;top:-29px;border-radius:55% 45% 55% 45%;transform:rotate(2deg);background:radial-gradient(ellipse at 50% 72%,#fff8c7 0 20%,#ffc85e 42%,#f18d59 75%);filter:drop-shadow(0 0 9px rgba(255,177,79,.75));transform-origin:50% 100%;animation:flicker .8s ease-in-out infinite alternate}
+    .candle:nth-child(even) .flame{animation-delay:-.4s}
+    .cake-card.blown .flame{opacity:0;transform:translateY(-20px) scale(.4);transition:opacity .35s,transform .35s}
+    .cake-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:14px}
+    .cake-actions button{border:1px solid #dca8b6;border-radius:999px;padding:10px 19px;background:#fff;color:var(--deep);font-size:17px;transition:transform .2s,background .2s}
+    .cake-actions button:hover{transform:translateY(-2px);background:#fff0f4}
+    .cake-actions .primary-button{border:0;background:var(--deep);color:#fff}
+    .cake-status{min-height:28px;margin:12px 0 0!important;color:var(--deep)!important;font-size:15px!important}
     .final-gift{color:#fff;background:radial-gradient(ellipse at 10% 8%,rgba(251,212,224,.2),transparent 32%),linear-gradient(145deg,#6d334d,#a34c6a 62%,#6f314d)}
     .final-gift .section-kicker{color:#f9dbe4}.final-gift .section-title{color:#fff}.final-gift .section-intro{color:#ffedf2}
     .final-gift .memory-video{box-shadow:0 24px 70px rgba(25,7,16,.35)}
@@ -89,6 +107,7 @@
     .closing strong{color:var(--deep);font-weight:400}
     @keyframes rise{from{opacity:0;transform:translateY(17px)}to{opacity:1;transform:translateY(0)}}
     @keyframes float{0%,100%{transform:translateY(0) rotate(-7deg)}50%{transform:translateY(-13px) rotate(7deg)}}
+    @keyframes flicker{from{transform:rotate(-5deg) scale(.96)}to{transform:rotate(5deg) scale(1.04)}}
     @media(max-width:780px){.envelopes{grid-template-columns:repeat(2,1fr)}.envelope:last-child{grid-column:1/-1}.gallery{gap:11px}.photo-card{padding:7px 7px 13px}.photo-card figcaption{font-size:15px}}
     @media(max-width:520px){.topbar{inset:19px 18px auto;font-size:10px}.lock-card{border-radius:23px}.entry-form{flex-direction:column}.entry-form button{width:100%}.countdown{gap:6px}.count-cell{padding:11px 3px}.count-cell span{font-size:11px}.gallery{grid-template-columns:1fr;max-width:370px;gap:17px}.photo-card,.photo-card:nth-child(2){margin:0;transform:none}.photo-card img{height:min(105vw,430px)}.envelopes{grid-template-columns:1fr 1fr}.envelope{min-height:155px;padding:16px 9px}.envelope:last-child{grid-column:auto}.memory-video{border-radius:16px}}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
@@ -132,6 +151,16 @@
         <div class="ornament"></div><p class="section-kicker">عيد ميلاد سعيد يا أنوسة</p>
         <h2 class="section-title">أمنياتي لكِ في عامك الجديد</h2>
         <p class="section-intro">نتمنى لك أيامًا خفيفة على قلبك، ضحكات من قلبك، ونجاحات تفرحي بيها. وتوصلي لكل حاجة تحلمي بيها، وتبقي محاطة بالناس اللي يحبوك ويقدروك.</p>
+        <div class="cake-card" id="cakeCard">
+          <h3>أمنيّة وشمعة يا إيناس</h3>
+          <p>خذي نفسًا… ولما تكوني جاهزة انفخي على الشموع ✨</p>
+          <div class="cake-scene" role="img" aria-label="كعكة عيد ميلاد عليها خمس شموع مضاءة">
+            <div class="candles" aria-hidden="true"><span class="candle"><i class="flame"></i></span><span class="candle"><i class="flame"></i></span><span class="candle"><i class="flame"></i></span><span class="candle"><i class="flame"></i></span><span class="candle"><i class="flame"></i></span></div>
+            <div class="cake" aria-hidden="true"></div>
+          </div>
+          <div class="cake-actions"><button class="primary-button" id="blowButton" type="button">🎤 ابدئي النفخ</button><button id="manualBlowButton" type="button">أطفئيها بلمسة</button><button id="relightButton" class="hidden" type="button">أعيدي إشعالها</button></div>
+          <p class="cake-status" id="cakeStatus" role="status" aria-live="polite">الميكروفون يشتغل بإذنك فقط، وتقدري تطفيها بلمسة.</p>
+        </div>
         <div class="wish-card">إيناس، اليوم نحتفل بيكِ إنتِ وبكل حاجة حلوة فيكِ. كل عام وأنتِ بخير، وإن شاء الله عامك الجديد يكون أجمل وأحنّ عليكِ من اللي فات. نحبك يا نوستي، عيد ميلاد سعيد.</div>
       </div>
     </section>
@@ -236,6 +265,15 @@
       const storyPage=document.getElementById('storyPage');
       const status=document.getElementById('status');
       const input=document.getElementById('password');
+      const cakeCard=document.getElementById('cakeCard');
+      const cakeStatus=document.getElementById('cakeStatus');
+      const blowButton=document.getElementById('blowButton');
+      const manualBlowButton=document.getElementById('manualBlowButton');
+      const relightButton=document.getElementById('relightButton');
+      let micStream=null;
+      let micContext=null;
+      let micFrame=0;
+      let loudSince=0;
       let audioContext=null;
       let musicTimer=null;
       let noteIndex=0;
@@ -302,6 +340,51 @@
         const isOpen=envelope.classList.toggle('open');envelope.setAttribute('aria-expanded',String(isOpen));
         envelope.querySelector('.envelope-hint').textContent=isOpen?'رسالة من جود':'افتحي الظرف';
       }));
+      function stopMic(){
+        if(micFrame)cancelAnimationFrame(micFrame);micFrame=0;
+        if(micStream){micStream.getTracks().forEach(track=>track.stop());micStream=null;}
+        if(micContext){micContext.close().catch(()=>{});micContext=null;}
+      }
+      function extinguishCandles(){
+        stopMic();cakeCard.classList.add('blown');
+        document.querySelector('.cake-scene').setAttribute('aria-label','كعكة عيد ميلاد أُطفئت شموعها');
+        cakeStatus.textContent='أمنيتك صارت بينك وبين النجوم… كل عام وأنتِ بخير يا أنوسة 💖';
+        blowButton.classList.add('hidden');manualBlowButton.classList.add('hidden');relightButton.classList.remove('hidden');
+      }
+      async function startBlowDetection(){
+        if(!navigator.mediaDevices?.getUserMedia){cakeStatus.textContent='الميكروفون غير متاح في هذا المتصفح. تقدري تطفي الشموع بلمسة.';return;}
+        blowButton.disabled=true;cakeStatus.textContent='اسمحي باستخدام الميكروفون، وبعدها انفخي على الشموع…';
+        try{
+          micStream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}});
+          const AudioContextClass=window.AudioContext||window.webkitAudioContext;
+          if(!AudioContextClass)throw new Error('Audio unavailable');
+          micContext=new AudioContextClass();await micContext.resume();
+          const analyser=micContext.createAnalyser();analyser.fftSize=1024;analyser.smoothingTimeConstant=.25;
+          micContext.createMediaStreamSource(micStream).connect(analyser);
+          const samples=new Uint8Array(analyser.fftSize);
+          loudSince=0;blowButton.textContent='🎤 أسمعك… انفخي!';cakeStatus.textContent='الميكروفون شغّال… انفخي بقوة شويّة على الشموع!';
+          const listen=()=>{
+            if(!analyser||cakeCard.classList.contains('blown'))return;
+            analyser.getByteTimeDomainData(samples);let sum=0;
+            for(const sample of samples){const value=(sample-128)/128;sum+=value*value;}
+            const volume=Math.sqrt(sum/samples.length);const now=performance.now();
+            if(volume>.075){if(!loudSince)loudSince=now;if(now-loudSince>260){extinguishCandles();return;}}
+            else loudSince=0;
+            micFrame=requestAnimationFrame(listen);
+          };
+          micFrame=requestAnimationFrame(listen);
+        }catch(error){
+          stopMic();blowButton.disabled=false;blowButton.textContent='🎤 حاولي مرة ثانية';
+          cakeStatus.textContent='ما قدرناش نشغّل الميكروفون. اسمحي به من المتصفح أو أطفئيها بلمسة.';
+        }
+      }
+      blowButton.addEventListener('click',startBlowDetection);
+      manualBlowButton.addEventListener('click',extinguishCandles);
+      relightButton.addEventListener('click',()=>{
+        cakeCard.classList.remove('blown');document.querySelector('.cake-scene').setAttribute('aria-label','كعكة عيد ميلاد عليها خمس شموع مضاءة');
+        cakeStatus.textContent='الميكروفون يشتغل بإذنك فقط، وتقدري تطفيها بلمسة.';
+        blowButton.disabled=false;blowButton.textContent='🎤 ابدئي النفخ';blowButton.classList.remove('hidden');manualBlowButton.classList.remove('hidden');relightButton.classList.add('hidden');
+      });
     })();
   </script>
 </body>
