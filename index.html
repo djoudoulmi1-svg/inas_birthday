@@ -99,6 +99,23 @@
     .cake-actions button:hover{transform:translateY(-2px);background:#fff0f4}
     .cake-actions .primary-button{border:0;background:var(--deep);color:#fff}
     .cake-status{min-height:28px;margin:12px 0 0!important;color:var(--deep)!important;font-size:15px!important}
+    .warning-screen{position:fixed;inset:0;z-index:30;display:grid;place-items:center;overflow:auto;padding:20px;background:rgba(47,27,39,.58);backdrop-filter:blur(8px)}
+    .warning-card{width:min(100%,540px);padding:clamp(26px,6vw,46px);border:1px solid #f0d8df;border-radius:28px;background:#fffafb;text-align:center;box-shadow:0 28px 90px rgba(36,14,26,.28)}
+    .warning-icon{font-size:35px;color:#b77a36}
+    .warning-card h2{font-size:clamp(30px,6vw,42px);line-height:1.35;color:var(--deep);margin:10px 0}
+    .warning-card p{font-size:19px;line-height:1.9;color:#69535f;margin:10px 0}
+    .warning-card .warning-detail{font-size:14px;line-height:1.8;color:#8a7881}
+    .warning-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:22px}
+    .warning-actions button,.private-back{border:1px solid #dca8b6;border-radius:999px;padding:11px 20px;background:#fff;color:var(--deep);font-size:17px}
+    .warning-actions .primary-button{border:0;background:var(--deep);color:#fff}
+    .private-room{min-height:100svh;padding:clamp(76px,10vw,120px) 22px;background:radial-gradient(ellipse at 15% 0,rgba(208,102,131,.11),transparent 34%),linear-gradient(155deg,#fffdfd,#fff2f6 58%,#f3f7f1);text-align:center}
+    .private-inner{width:min(100%,900px);margin:auto}
+    .private-room h1{font-size:clamp(42px,8vw,74px);font-weight:400;line-height:1.2;color:var(--deep);margin:0 0 16px}
+    .private-room .private-intro{font-size:clamp(19px,3vw,24px);line-height:1.9;color:#745e6b;max-width:690px;margin:0 auto 38px}
+    .private-video-card{padding:clamp(18px,4vw,30px);margin:24px auto;border:1px solid #edd4dd;border-radius:25px;background:rgba(255,255,255,.8);box-shadow:0 16px 45px rgba(105,50,74,.1)}
+    .private-video-card h2{font-size:clamp(25px,4vw,34px);font-weight:400;color:#694d5b;margin:0 0 16px}
+    .private-video{display:block;width:min(100%,720px);max-height:78svh;margin:auto;border-radius:18px;background:#21151b;box-shadow:var(--shadow)}
+    .private-back{margin-top:18px}
     .final-gift{color:#fff;background:radial-gradient(ellipse at 10% 8%,rgba(251,212,224,.2),transparent 32%),linear-gradient(145deg,#6d334d,#a34c6a 62%,#6f314d)}
     .final-gift .section-kicker{color:#f9dbe4}.final-gift .section-title{color:#fff}.final-gift .section-intro{color:#ffedf2}
     .final-gift .memory-video{box-shadow:0 24px 70px rgba(25,7,16,.35)}
@@ -133,6 +150,16 @@
       </form>
       <p class="status" id="status" role="status" aria-live="polite"></p>
     </main>
+  </div>
+
+  <div class="warning-screen hidden" id="warningScreen" role="alertdialog" aria-modal="true" aria-labelledby="warningTitle" aria-describedby="warningCopy">
+    <div class="warning-card">
+      <div class="warning-icon" aria-hidden="true">✧</div>
+      <h2 id="warningTitle">قبل ما تكمّلي…</h2>
+      <p id="warningCopy">هذا الركن قد يحتوي على فيديوهات شخصية أو مشاعر وذكريات قوية. خذي راحتك، وإذا ما كنتيش مستعدة تقدري ترجعي في أي وقت.</p>
+      <p class="warning-detail">ملاحظة: رمز 2031 يخفي الصفحة فقط؛ ملفات الفيديو مستضافة علنًا ويمكن فتح روابطها مباشرة.</p>
+      <div class="warning-actions"><button id="returnFromWarning" type="button">نرجع للصفحة</button><button class="primary-button" id="continueToPrivate" type="button">أنا مستعدة، تابعي</button></div>
+    </div>
   </div>
 
   <main class="page hidden" id="storyPage">
@@ -258,6 +285,23 @@
     <footer class="closing">إلى <strong>إيناس بورزق</strong>، من <strong>جود عولمي</strong>، بكل الحب.<br><span lang="en">Our Story · started on 5 April 2026</span></footer>
   </main>
 
+  <main class="private-room hidden" id="privateRoom">
+    <div class="private-inner">
+      <p class="section-kicker">ركن خاص · 2031</p>
+      <h1>مفاجأتان من قلبي</h1>
+      <p class="private-intro">وصلتِ لهذا الركن لأن معكِ كلمة السر. شاهدي الفيديوهين على راحتك، وتقدري ترجعي لحكايتنا وقت ما تحبي.</p>
+      <section class="private-video-card" aria-labelledby="privateVideoOneTitle">
+        <h2 id="privateVideoOneTitle">الفيديو الأول</h2>
+        <video class="private-video" src="https://github.com/djoudoulmi1-svg/inas_birthday/releases/download/v1.1/surprise-one.mp4" controls playsinline preload="metadata" aria-label="الفيديو الأول من الركن الخاص"></video>
+      </section>
+      <section class="private-video-card" aria-labelledby="privateVideoTwoTitle">
+        <h2 id="privateVideoTwoTitle">الفيديو الثاني</h2>
+        <video class="private-video" src="https://github.com/djoudoulmi1-svg/inas_birthday/releases/download/v1.1/surprise-two.mp4" controls playsinline preload="metadata" aria-label="الفيديو الثاني من الركن الخاص"></video>
+      </section>
+      <button class="private-back" id="privateBack" type="button">العودة إلى صفحة إيناس</button>
+    </div>
+  </main>
+
   <script>
     (()=>{
       const birthday=new Date('2027-01-19T00:00:00+01:00').getTime();
@@ -265,6 +309,8 @@
       const storyPage=document.getElementById('storyPage');
       const status=document.getElementById('status');
       const input=document.getElementById('password');
+      const warningScreen=document.getElementById('warningScreen');
+      const privateRoom=document.getElementById('privateRoom');
       const cakeCard=document.getElementById('cakeCard');
       const cakeStatus=document.getElementById('cakeStatus');
       const blowButton=document.getElementById('blowButton');
@@ -332,6 +378,7 @@
         event.preventDefault();
         const code=input.value.trim();
         if(code==='2009'){status.textContent='';openStory(true);return;}
+        if(code==='2031'){status.textContent='';warningScreen.classList.remove('hidden');document.getElementById('continueToPrivate').focus();return;}
         if(code==='2032'&&Date.now()>=birthday){status.textContent='';openStory(false);return;}
         if(code==='2032'&&Date.now()<birthday){status.textContent='باقي شوية على يوم ميلادك… الحكاية تفتح في 19 جانفي 2027.';return;}
         status.textContent='كلمة السر ماشي هي هذي… جرّبي مرة أخرى يا إيناس.';input.select();
@@ -340,6 +387,15 @@
         const isOpen=envelope.classList.toggle('open');envelope.setAttribute('aria-expanded',String(isOpen));
         envelope.querySelector('.envelope-hint').textContent=isOpen?'رسالة من جود':'افتحي الظرف';
       }));
+      document.getElementById('returnFromWarning').addEventListener('click',()=>{
+        warningScreen.classList.add('hidden');input.value='';input.focus();
+      });
+      document.getElementById('continueToPrivate').addEventListener('click',()=>{
+        warningScreen.classList.add('hidden');lockScreen.classList.add('hidden');privateRoom.classList.remove('hidden');document.body.classList.remove('locked');
+      });
+      document.getElementById('privateBack').addEventListener('click',()=>{
+        privateRoom.classList.add('hidden');lockScreen.classList.remove('hidden');document.body.classList.add('locked');input.value='';input.focus();
+      });
       function stopMic(){
         if(micFrame)cancelAnimationFrame(micFrame);micFrame=0;
         if(micStream){micStream.getTracks().forEach(track=>track.stop());micStream=null;}
