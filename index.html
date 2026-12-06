@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8f8">
+  <meta name="description" content="Our Story — حكاية جود وإيناس، هدية عيد ميلاد مليئة بالذكريات والحب.">
+  <title>Our Story — إلى إيناس</title>
+  <link rel="canonical" href="https://djoudoulmi1-svg.github.io/inas_birthday/">
+  <style>
+    :root{--ink:#372732;--muted:#887480;--rose:#d96783;--deep:#a74566;--paper:#fffafb;--pink:#ffe7ed;--green:#eaf3e8;--blue:#e9f0fa;--yellow:#fff3d8;--line:#f0d8df;--shadow:0 24px 70px rgba(105,50,74,.12)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:"Amiri","Noto Naskh Arabic",Georgia,serif}
+    body.locked{overflow:hidden}
+    button,input{font:inherit}
+    button{cursor:pointer}
+    .hidden{display:none!important}
+    .lock-screen{position:fixed;inset:0;z-index:20;display:grid;place-items:center;overflow:auto;padding:28px 18px;background:radial-gradient(ellipse at 13% 82%,rgba(208,102,131,.15),transparent 30%),radial-gradient(ellipse at 90% 12%,rgba(139,172,142,.15),transparent 29%),linear-gradient(145deg,#fffdfd,#fff5f7 55%,#f6f8ff);}
+    .lock-screen:before,.lock-screen:after{content:"✿";position:fixed;color:rgba(194,113,139,.2);font-size:72px;pointer-events:none;animation:float 8s ease-in-out infinite}
+    .lock-screen:before{top:9%;left:8%}.lock-screen:after{right:7%;bottom:8%;font-size:48px;animation-delay:-3s}
+    .lock-card{width:min(100%,560px);padding:clamp(28px,6vw,56px);text-align:center;border:1px solid rgba(211,151,169,.36);border-radius:30px;background:rgba(255,255,255,.78);box-shadow:var(--shadow);backdrop-filter:blur(14px);position:relative}
+    .lock-mark{font-size:28px;color:var(--deep);margin-bottom:8px}
+    .brand{font:600 12px/1.4 "DM Sans",Arial,sans-serif;letter-spacing:.26em;color:var(--deep);direction:ltr}
+    .lock-card h1{font-weight:400;font-size:clamp(42px,8vw,70px);line-height:1.15;margin:14px 0 8px}
+    .lock-card h1 span{color:var(--deep)}
+    .lock-copy{font-size:20px;line-height:1.9;color:#715c68;margin:12px auto 26px;max-width:410px}
+    .countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:22px 0 25px;direction:ltr}
+    .count-cell{padding:13px 6px 10px;border:1px solid #f1d7df;border-radius:16px;background:linear-gradient(160deg,#fff,#fff5f7)}
+    .count-cell strong{display:block;font:500 clamp(22px,5vw,32px)/1.2 "DM Sans",Arial,sans-serif;color:var(--deep);font-variant-numeric:tabular-nums}
+    .count-cell span{font-size:13px;color:var(--muted);direction:rtl;display:block;margin-top:5px}
+    .hint{font-size:16px;line-height:1.8;color:#82717a;margin:12px 0 22px}
+    .hint strong{color:var(--deep);font-weight:700}
+    .entry-form{display:flex;gap:9px;max-width:370px;margin:0 auto}
+    .entry-form input{min-width:0;flex:1;border:1px solid #e7c8d2;border-radius:14px;padding:12px 15px;background:#fff;text-align:center;letter-spacing:.22em;font:500 17px "DM Sans",Arial,sans-serif;color:var(--ink);outline:none}
+    .entry-form input:focus{border-color:var(--rose);box-shadow:0 0 0 3px rgba(217,103,131,.13)}
+    .entry-form button,.primary-button{border:0;border-radius:14px;padding:12px 20px;background:var(--deep);color:#fff;font-size:17px;box-shadow:0 8px 20px rgba(167,69,102,.2);transition:transform .2s,background .2s}
+    .entry-form button:hover,.primary-button:hover{transform:translateY(-2px);background:#8f3757}
+    .status{min-height:28px;margin:12px 0 0;font-size:15px;color:var(--deep)}
+    .page{overflow:hidden;background:linear-gradient(180deg,#fffdfd,#fffafa 42%,#fff)}
+    .topbar{position:absolute;z-index:2;inset:24px 6vw auto;display:flex;justify-content:space-between;align-items:center;color:#806b77;font:12px "DM Sans",Arial,sans-serif;letter-spacing:.12em}
+    .topbar .date{direction:ltr}
+    .hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:108px 22px 76px;position:relative;isolation:isolate;background:radial-gradient(ellipse at 7% 90%,rgba(213,120,144,.12),transparent 34%),radial-gradient(ellipse at 93% 12%,rgba(134,169,142,.14),transparent 32%),linear-gradient(135deg,#fff,#fff6f8 59%,#fff)}
+    .hero:before,.hero:after{content:"";position:absolute;width:min(76vw,470px);aspect-ratio:1;border:1px solid rgba(181,102,129,.15);border-radius:50%;z-index:-1}
+    .hero:after{width:min(91vw,590px);border-color:rgba(181,102,129,.09)}
+    .hero-inner{max-width:760px;animation:rise .9s ease both}
+    .eyebrow,.section-kicker{font:500 11px "DM Sans",Arial,sans-serif;letter-spacing:.2em;color:var(--deep);margin:0 0 20px;text-transform:uppercase}
+    h2{font-weight:400}
+    .hero h1{font-weight:400;font-size:clamp(54px,11vw,112px);line-height:1.05;letter-spacing:-.04em;margin:0}
+    .hero h1 em{font-style:normal;color:var(--deep)}
+    .hero-copy{font-size:clamp(20px,3vw,27px);line-height:1.85;color:#745e6b;margin:23px auto 32px;max-width:650px}
+    .scroll-link{display:inline-flex;gap:10px;align-items:center;text-decoration:none;color:var(--deep);font-size:19px;border-bottom:1px solid #d6a8b7;padding-bottom:7px;transition:gap .2s}
+    .scroll-link:hover{gap:17px}
+    section.content-section{padding:clamp(78px,11vw,125px) 22px;text-align:center;position:relative}
+    .inner{width:min(100%,850px);margin:auto}
+    .ornament{height:1px;width:40px;background:#c893a5;margin:0 auto 26px;position:relative}
+    .ornament:after{content:"✦";position:absolute;left:50%;top:50%;transform:translate(-50%,-57%);background:var(--paper);padding:0 8px;color:#bb7890;font-size:16px}
+    .section-title{font-size:clamp(34px,6vw,58px);line-height:1.25;margin:0 0 22px}
+    .section-intro{font-size:clamp(19px,3vw,24px);line-height:1.95;color:#725f69;max-width:700px;margin:0 auto 38px}
+    .chapter{background:linear-gradient(145deg,#fff0f4,#fff 67%)}
+    .chapter:nth-of-type(even){background:linear-gradient(145deg,#f1f6ef,#fff 70%)}
+    .chapter .chapter-copy{font-size:clamp(21px,3.4vw,29px);line-height:2.05;color:#58464f;max-width:700px;margin:0 auto}
+    .date-chip{display:inline-block;border:1px solid #e8cbd5;border-radius:40px;padding:7px 17px;color:var(--deep);font:12px "DM Sans",Arial,sans-serif;letter-spacing:.08em;margin:0 0 22px;direction:ltr}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;margin:42px auto 12px;max-width:930px;align-items:start}
+    .photo-card{margin:0;background:#fff;padding:9px 9px 16px;border-radius:18px;box-shadow:0 15px 38px rgba(95,55,72,.11);transform:rotate(var(--tilt,0deg));transition:transform .3s,box-shadow .3s}
+    .photo-card:hover{transform:translateY(-6px) rotate(0);box-shadow:0 22px 46px rgba(95,55,72,.16)}
+    .photo-card img{display:block;width:100%;height:clamp(195px,34vw,355px);object-fit:cover;object-position:center 34%;border-radius:12px}
+    .photo-card figcaption{font-size:17px;color:#76616d;padding:12px 4px 0;line-height:1.5}
+    .photo-card:nth-child(2){--tilt:1.5deg;margin-top:28px}.photo-card:nth-child(1){--tilt:-1.3deg}
+    .memory-video{width:min(100%,720px);margin:42px auto 0;display:block;border-radius:22px;background:#21151b;box-shadow:var(--shadow);max-height:78svh}
+    .video-caption{font-size:17px;color:var(--muted);margin:15px auto 0;line-height:1.7}
+    .envelopes{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:42px auto 0;max-width:900px}
+    .envelope{border:1px solid #edd4dd;border-radius:19px;background:linear-gradient(145deg,#fff,#fff4f6);min-height:180px;padding:19px 12px 17px;box-shadow:0 12px 28px rgba(113,65,83,.07);transition:transform .25s,border-color .25s}
+    .envelope:hover{transform:translateY(-5px);border-color:#d897aa}
+    .envelope-icon{font-size:37px;line-height:1.2;color:var(--deep);display:block;margin-bottom:9px}
+    .envelope-title{font-size:18px;color:#694d5b;line-height:1.4}
+    .envelope-hint{display:block;font-size:13px;color:#9c8290;margin-top:7px}
+    .envelope-note{display:none;margin:14px 0 0;font-size:17px;line-height:1.75;color:#563e49;border-top:1px solid #f0dce2;padding-top:13px}
+    .envelope.open{background:#fff;border-color:#d690a4}.envelope.open .envelope-note{display:block}
+    .mom-note{background:linear-gradient(135deg,#f4f8f1,#fff 80%)}
+    .mom-quote{font-size:clamp(23px,4vw,36px);line-height:1.8;color:#527158;margin:18px auto 0}
+    .future{background:linear-gradient(145deg,#fff5e3,#fffaf5 60%,#fff)}
+    .wish-card{max-width:760px;margin:35px auto 0;padding:clamp(24px,5vw,44px);border:1px solid #ecdcb7;border-radius:25px;background:rgba(255,255,255,.72);box-shadow:0 15px 42px rgba(132,105,64,.09);font-size:clamp(20px,3.2vw,27px);line-height:2;color:#584b3b}
+    .final-gift{color:#fff;background:radial-gradient(ellipse at 10% 8%,rgba(251,212,224,.2),transparent 32%),linear-gradient(145deg,#6d334d,#a34c6a 62%,#6f314d)}
+    .final-gift .section-kicker{color:#f9dbe4}.final-gift .section-title{color:#fff}.final-gift .section-intro{color:#ffedf2}
+    .final-gift .memory-video{box-shadow:0 24px 70px rgba(25,7,16,.35)}
+    .final-gift .video-caption{color:#f8dfe7}
+    .closing{padding:74px 20px 35px;text-align:center;background:#fff;color:#977e89;font-size:16px;line-height:1.9}
+    .closing strong{color:var(--deep);font-weight:400}
+    @keyframes rise{from{opacity:0;transform:translateY(17px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes float{0%,100%{transform:translateY(0) rotate(-7deg)}50%{transform:translateY(-13px) rotate(7deg)}}
+    @media(max-width:780px){.envelopes{grid-template-columns:repeat(2,1fr)}.envelope:last-child{grid-column:1/-1}.gallery{gap:11px}.photo-card{padding:7px 7px 13px}.photo-card figcaption{font-size:15px}}
+    @media(max-width:520px){.topbar{inset:19px 18px auto;font-size:10px}.lock-card{border-radius:23px}.entry-form{flex-direction:column}.entry-form button{width:100%}.countdown{gap:6px}.count-cell{padding:11px 3px}.count-cell span{font-size:11px}.gallery{grid-template-columns:1fr;max-width:370px;gap:17px}.photo-card,.photo-card:nth-child(2){margin:0;transform:none}.photo-card img{height:min(105vw,430px)}.envelopes{grid-template-columns:1fr 1fr}.envelope{min-height:155px;padding:16px 9px}.envelope:last-child{grid-column:auto}.memory-video{border-radius:16px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body class="locked">
+  <div class="lock-screen" id="lockScreen">
+    <main class="lock-card" aria-labelledby="lockTitle">
+      <div class="lock-mark" aria-hidden="true">✿</div>
+      <div class="brand">OUR STORY</div>
+      <h1 id="lockTitle">إلى <span>إيناس</span></h1>
+      <p class="lock-copy">حكايتنا محفوظة هنا… وتفتح في يومك الحلو.</p>
+      <div class="countdown" aria-label="الوقت المتبقي حتى عيد الميلاد">
+        <div class="count-cell"><strong id="days">--</strong><span>يوم</span></div>
+        <div class="count-cell"><strong id="hours">--</strong><span>ساعة</span></div>
+        <div class="count-cell"><strong id="minutes">--</strong><span>دقيقة</span></div>
+        <div class="count-cell"><strong id="seconds">--</strong><span>ثانية</span></div>
+      </div>
+      <p class="hint">تلميحة كلمة السر: <strong>سنة أتمنى أن نبدأ فيها خطوة جديدة في حكايتنا</strong></p>
+      <form class="entry-form" id="entryForm">
+        <input id="password" type="password" inputmode="numeric" autocomplete="off" maxlength="4" aria-label="كلمة المرور" placeholder="••••" required>
+        <button type="submit">افتحي الحكاية</button>
+      </form>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+    </main>
+  </div>
+
+  <main class="page hidden" id="storyPage">
+    <div class="topbar"><span>اليوم يومك يا إيناس</span><span class="date">19 JANUARY 2027</span></div>
+    <section class="hero" aria-labelledby="storyTitle">
+      <div class="hero-inner">
+        <p class="eyebrow">19 يناير · نهار إيناس</p>
+        <h1 id="storyTitle">كل عام وأنتِ بخير<br><em>يا إيناس</em></h1>
+        <p class="hero-copy">اليوم نهارك إنتِ، وحبيت أول كلمة في هديتك تكون عليكِ: على قلبك الحنون، شخصيتك الحلوة، ضحكتك وحضورك اللي يفرّحني. نتمنالك سنة جديدة مليانة فرح وراحة ونجاح، وتبقي ديما منوّرة كيما إنتِ.</p>
+        <a class="scroll-link" href="#birthday-wish">شوفي أمنيتك <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section class="content-section future" id="birthday-wish">
+      <div class="inner">
+        <div class="ornament"></div><p class="section-kicker">عيد ميلاد سعيد يا أنوسة</p>
+        <h2 class="section-title">أمنياتي لكِ في عامك الجديد</h2>
+        <p class="section-intro">نتمنى لك أيامًا خفيفة على قلبك، ضحكات من قلبك، ونجاحات تفرحي بيها. وتوصلي لكل حاجة تحلمي بيها، وتبقي محاطة بالناس اللي يحبوك ويقدروك.</p>
+        <div class="wish-card">إيناس، اليوم نحتفل بيكِ إنتِ وبكل حاجة حلوة فيكِ. كل عام وأنتِ بخير، وإن شاء الله عامك الجديد يكون أجمل وأحنّ عليكِ من اللي فات. نحبك يا نوستي، عيد ميلاد سعيد.</div>
+      </div>
+    </section>
+
+    <section class="content-section chapter" id="beginning">
+      <div class="inner">
+        <div class="ornament"></div><p class="section-kicker">وبعد ما احتفلنا بيكِ…</p>
+        <h2 class="section-title"><span lang="en">Our Story</span></h2>
+        <p class="chapter-copy">هذي هديتك إنتِ أولًا، يا إيناس. ومن بعد، حبيت نرجع معاكِ لأول صفحة من حكايتنا… من نهار كنت نهدر على ضغط الباك في قروب تيليغرام، ووصلتني منك أول رسالة تشجيع.</p>
+      </div>
+    </section>
+
+    <section class="content-section chapter">
+      <div class="inner">
+        <div class="ornament"></div><p class="section-kicker">الفصل الأول · البداية</p>
+        <span class="date-chip">5 APRIL 2026 · TELEGRAM</span>
+        <h2 class="section-title">رسالة وصلت في وقتها</h2>
+        <p class="chapter-copy">كنت نهدر في قروب تيليغرام على ضغط الباك، وكنتِ الوحيدة اللي بعثتِلي في الخاص. رسالة تشجيع منك خلاتني نحس بلي كاين شخص يساندني ويوقف معايا. ما كنتش نعرف بلي هذيك الرسالة الصغيرة راح تفتح أجمل حكاية.</p>
+      </div>
+    </section>
+
+    <section class="content-section chapter">
+      <div class="inner">
+        <div class="ornament"></div><p class="section-kicker">الفصل الثاني · تحدّي الدراسة</p>
+        <h2 class="section-title">كنا نشرحو لبعضانا</h2>
+        <p class="chapter-copy">اقترحتِ عليا منافسة باش نقراو أكثر، وحتى لو ما خدمناش بالتحدّي كيما لازم، بقينا نشرحو لبعضانا ونشجعو بعضانا. وما ننساش كي قلتيلي: «اشرحلي الفيزياء».</p>
+      </div>
+    </section>
+
+    <section class="content-section chapter">
+      <div class="inner">
+        <div class="ornament"></div><p class="section-kicker">الفصل الثالث · مشاعر كبرت</p>
+        <h2 class="section-title">كل شيء فيكِ قرّبني ليكِ</h2>
+        <p class="chapter-copy">أسلوبك، شخصيتك، حضورك معايا، تصرفاتك، ضحكتك وجمالك… كل شيء فيك خلاني نحبك. ومن بعد جات اللحظة اللي صارحتك فيها بمشاعري، وأنا متفكر آخر حاجة قلتيهالي قبل ما نعترفلك: «الرجال لي يديرو الخطوة الأولى».</p>
+      </div>
+    </section>
+
+    <section class="content-section chapter">
+      <div class="inner">
+        <div class="ornament"></div><p class="section-kicker">ذكرى نحبها</p>
+        <h2 class="section-title">أول مكالمة طويلة على سناب</h2>
+        <p class="section-intro">ثلاث صور من أول مكالمة فيديو طويلة بيناتنا… لحظات صغيرة بصح غالية بزاف.</p>
+        <div class="gallery">
+          <figure class="photo-card"><img src="7680.jpg" alt="إيناس وجود في مكالمة فيديو" loading="lazy"><figcaption>أول مكالمة طويلة… وذكرى ما تتنساش.</figcaption></figure>
+          <figure class="photo-card"><img src="7681.jpg" alt="إيناس تبتسم خلال مكالمة الفيديو" loading="lazy"><figcaption>ضحكتك من الحوايج اللي تبقى في البال.</figcaption></figure>
+          <figure class="photo-card"><img src="7682.jpg" alt="إيناس وجود يرسمان قلبًا بأيديهما" loading="lazy"><figcaption>قلب صغير، ومعناه كبير عندي.</figcaption></figure>
+        </div>
+        <video class="memory-video" src="https://github.com/djoudoulmi1-svg/inas_birthday/releases/download/v1.0/our-call.mp4" controls playsinline preload="metadata" aria-label="فيديو من ذكرياتنا"></video>
+        <p class="video-caption">فيديو ثاني من ذكرياتنا، خليته هنا باش نرجعوله كي نشتاقو.</p>
+      </div>
+    </section>
+
+    <section class="content-section mom-note">
+      <div class="inner">
+        <div class="ornament"></div><p class="section-kicker">ذكرى خاصة</p>
+        <h2 class="section-title">حتى ماما حباتك</h2>
+        <p class="section-intro">أول مرة هضرتي مع ماما كانت هدرة حلوة، ومن بعدها ولات بيناتكم أسراركم الصغيرة.</p>
+        <p class="mom-quote">«حتى أنتِ وماما صار بيناتكم أسرار حلوة.»</p>
+      </div>
+    </section>
+
+    <section class="content-section chapter">
+      <div class="inner">
+        <div class="ornament"></div><p class="section-kicker">خمسة أظرف من قلبي</p>
+        <h2 class="section-title">افتحيهم وحدة بوحدة</h2>
+        <p class="section-intro">كل ظرف يخبي كلمة من حكايتنا. اضغطي عليه باش تفتحيه.</p>
+        <div class="envelopes">
+          <button class="envelope" type="button" aria-expanded="false"><span class="envelope-icon" aria-hidden="true">✉</span><span class="envelope-title">أول رسالة</span><span class="envelope-hint">افتحي الظرف</span><span class="envelope-note">كانت أول ميساج ليك إيناس هي الرسالة تاعك ليا، وعمري مننساها نوستي كيما منيش رح ننسا حبي ليك نوستي.</span></button>
+          <button class="envelope" type="button" aria-expanded="false"><span class="envelope-icon" aria-hidden="true">✉</span><span class="envelope-title">تحدّي الباك</span><span class="envelope-hint">افتحي الظرف</span><span class="envelope-note">كان تحدي لي جامي خدمنا بيه، كنا نشرحو لبعضانا ونتي متفكر كي قلتيلي اشرحلي الفيزياء؟ ونحبك نوسة.</span></button>
+          <button class="envelope" type="button" aria-expanded="false"><span class="envelope-icon" aria-hidden="true">✉</span><span class="envelope-title">خطوة الاعتراف</span><span class="envelope-hint">افتحي الظرف</span><span class="envelope-note">من كلشي فيك مليح نوسة، لدرجة حبيتك من أول ميساج. بدات تتكون مشاعر ليك، مشاعر لي جامي رح نندم أنها تكونت. وراني متفكر آخر حاجة قلتيهالي قبل ما نعترفلك: الرجال لي يديرو الخطوة الأولى.</span></button>
+          <button class="envelope" type="button" aria-expanded="false"><span class="envelope-icon" aria-hidden="true">✉</span><span class="envelope-title">هدرتنا الأولى</span><span class="envelope-hint">افتحي الظرف</span><span class="envelope-note">أول هدرة بيناتنا وأفضل هدرة حبيتها. حبيتك وربي ميحرمنيش من حبي ليك.</span></button>
+          <button class="envelope" type="button" aria-expanded="false"><span class="envelope-icon" aria-hidden="true">✉</span><span class="envelope-title">أمنيتي لينا</span><span class="envelope-hint">افتحي الظرف</span><span class="envelope-note">نوستي، نتمنى نبقاو ديما مع بعض، نصبروا على بعضانا وما نخليوش حتى نهار صعيب يفرّقنا. كي تجينا المشاكل، نواجهوها مع بعض ونحلوها بعقل وقلب كبير، خاطر كل نهار صعيب راح يفوت ويولي ذكرى. ونتمنى نهار نحكيو لأولادنا على حكايتنا، ونقولولهم بلي حبنا كبر بالصبر والوفاء. نحبك، ونتمنى 2032 تكون بداية خطوة جديدة في حكايتنا.</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section future">
+      <div class="inner">
+        <div class="ornament"></div><p class="section-kicker">إلى اللي جاي</p>
+        <h2 class="section-title">كل يوم صعيب راح يفوت</h2>
+        <p class="section-intro">ما نقدرش نوعدك بلي كل الأيام تكون سهلة، بصح نتمنى نواجهوها مع بعض، ونحلو مشاكلنا بعقل وهدوء، وما نخليوش الخوف يخلينا نهربو من بعضانا. كل يوم راح يفوت ويولي ذكرى… وإن شاء الله نحكيوها لأولادنا يومًا ما.</p>
+        <div class="wish-card">نتمنى تبقاي معايا وتصبرى عليا، وما يخلي حتى واحد فينا الآخر. نحبك يا إيناس، ونحب نكمل معاك كل الفصول الجاية من حكايتنا.</div>
+      </div>
+    </section>
+
+    <section class="content-section final-gift">
+      <div class="inner">
+        <div class="ornament"></div><p class="section-kicker">آخر هدية… من ذاك النهار</p>
+        <h2 class="section-title">إلى أنوسة، أنوستي، نوستي</h2>
+        <p class="section-intro">هذي رسالة صورتها ليك في 6 ديسمبر 2026. خليتها آخر هدية في حكايتنا، ومعها كلام واحد من قلبي: نحبك، ونحب تكوني شريكة عمري وزوجتي المستقبلية بإذن الله.</p>
+        <video class="memory-video" id="birthdayVideo" src="https://github.com/djoudoulmi1-svg/inas_birthday/releases/download/v1.0/birthday-message.mp4" controls playsinline preload="metadata" aria-label="رسالة جود لإيناس من 6 ديسمبر 2026"></video>
+        <p class="video-caption">كل عام وأنتِ أقرب إنسانة لقلبي يا إيناس. أجمل فصول حكايتنا ما زالت أمامنا.</p>
+      </div>
+    </section>
+    <footer class="closing">إلى <strong>إيناس بورزق</strong>، من <strong>جود عولمي</strong>، بكل الحب.<br><span lang="en">Our Story · started on 5 April 2026</span></footer>
+  </main>
+
+  <script>
+    (()=>{
+      const birthday=new Date('2027-01-19T00:00:00+01:00').getTime();
+      const lockScreen=document.getElementById('lockScreen');
+      const storyPage=document.getElementById('storyPage');
+      const status=document.getElementById('status');
+      const input=document.getElementById('password');
+      let audioContext=null;
+      let musicTimer=null;
+      let noteIndex=0;
+      const chords=[[220,261.63,329.63,392],[196,246.94,293.66,369.99],[174.61,220,261.63,329.63],[196,246.94,293.66,392]];
+
+      function updateCountdown(){
+        const remaining=Math.max(0,birthday-Date.now());
+        const parts={days:Math.floor(remaining/86400000),hours:Math.floor(remaining%86400000/3600000),minutes:Math.floor(remaining%3600000/60000),seconds:Math.floor(remaining%60000/1000)};
+        for(const [id,value] of Object.entries(parts)) document.getElementById(id).textContent=String(value).padStart(2,'0');
+        if(Date.now()>=birthday) document.querySelector('.lock-copy').textContent='جاء يومك الحلو… أدخلي كلمة السر وافتحي حكايتنا.';
+      }
+      updateCountdown();
+      setInterval(updateCountdown,1000);
+
+      function playChord(){
+        if(!audioContext||audioContext.state!=='running') return;
+        const now=audioContext.currentTime;
+        const chord=chords[noteIndex++%chords.length];
+        chord.forEach((frequency,index)=>{
+          const oscillator=audioContext.createOscillator();
+          const gain=audioContext.createGain();
+          const filter=audioContext.createBiquadFilter();
+          oscillator.type=index===0?'sine':'triangle';
+          oscillator.frequency.value=frequency;
+          filter.type='lowpass';filter.frequency.value=820;
+          gain.gain.setValueAtTime(.0001,now);
+          gain.gain.exponentialRampToValueAtTime(index===0 ? 0.035 : 0.018,now+.65);
+          gain.gain.exponentialRampToValueAtTime(.0001,now+4.8);
+          oscillator.connect(filter);filter.connect(gain);gain.connect(audioContext.destination);
+          oscillator.start(now);oscillator.stop(now+4.9);
+        });
+      }
+      async function startMusic(){
+        try{
+          const AudioContextClass=window.AudioContext||window.webkitAudioContext;
+          if(!AudioContextClass)return;
+          audioContext=new AudioContextClass();
+          await audioContext.resume();
+          playChord();
+          musicTimer=setInterval(playChord,4200);
+        }catch(error){/* audio support varies by browser */}
+      }
+      function pauseMusic(){if(audioContext&&audioContext.state==='running')audioContext.suspend()}
+      function resumeMusic(){if(audioContext&&audioContext.state==='suspended')audioContext.resume()}
+      document.querySelectorAll('video').forEach(video=>{
+        video.addEventListener('play',pauseMusic);
+        video.addEventListener('ended',resumeMusic);
+        video.addEventListener('pause',resumeMusic);
+      });
+      function openStory(preview){
+        lockScreen.classList.add('hidden');storyPage.classList.remove('hidden');document.body.classList.remove('locked');
+        if(preview)document.body.dataset.preview='true';
+        startMusic();
+      }
+      document.getElementById('entryForm').addEventListener('submit',event=>{
+        event.preventDefault();
+        const code=input.value.trim();
+        if(code==='2009'){status.textContent='';openStory(true);return;}
+        if(code==='2032'&&Date.now()>=birthday){status.textContent='';openStory(false);return;}
+        if(code==='2032'&&Date.now()<birthday){status.textContent='باقي شوية على يوم ميلادك… الحكاية تفتح في 19 جانفي 2027.';return;}
+        status.textContent='كلمة السر ماشي هي هذي… جرّبي مرة أخرى يا إيناس.';input.select();
+      });
+      document.querySelectorAll('.envelope').forEach(envelope=>envelope.addEventListener('click',()=>{
+        const isOpen=envelope.classList.toggle('open');envelope.setAttribute('aria-expanded',String(isOpen));
+        envelope.querySelector('.envelope-hint').textContent=isOpen?'رسالة من جود':'افتحي الظرف';
+      }));
+    })();
+  </script>
+</body>
+</html>
+
